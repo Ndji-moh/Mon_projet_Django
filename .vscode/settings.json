@@ -1,0 +1,33 @@
+// .vscode/settings.json
+{
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.fixAll.eslint": true
+    },
+    "files.associations": {
+      "*.jsx": "javascriptreact",
+      "*.js": "javascript"
+    },
+    "emmet.includeLanguages": {
+      "javascript": "javascriptreact"
+    },
+    "tailwindCSS.includeLanguages": {
+      "javascript": "javascript",
+      "javascriptreact": "javascriptreact"
+    },
+    "tailwindCSS.experimental.classRegex": [
+      ["className=\"([^\"]*)\"", "([^\"]*)"]
+    ],
+    "editor.quickSuggestions": {
+      "strings": true
+    },
+    "search.exclude": {
+      "**/node_modules": true,
+      "**/dist": true,
+      "**/build": true
+    },
+    "files.exclude": {
+      "**/.git": true,
+      "**/node_modules": true
+    }
+  }
